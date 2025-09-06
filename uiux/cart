@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>EcoFinds - Your Cart</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #38a169;--secondary-color: #f7fafc;--text-primary: #2d3748;--text-secondary: #718096;--border-color: #e2e8f0;
+      }
+      .bg-primary {
+        background-color: var(--primary-color);
+      }
+      .text-primary-fg {
+        color: white;
+      }
+      .border-primary {
+        border-color: var(--primary-color);
+      }
+      .hover\:bg-primary-dark:hover {
+        background-color: #2f855a;}
+      body {
+        font-family: 'Inter', "Noto Sans", sans-serif;
+        background-color: var(--secondary-color);
+      }
+    </style>
+</head>
+<body class="text-text-primary">
+<div class="flex min-h-screen flex-col">
+<header class="bg-white/80 sticky top-0 z-10 w-full border-b border-border-color px-4 py-3 backdrop-blur-md sm:px-10">
+<div class="mx-auto flex max-w-7xl items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">
+                eco
+            </span>
+<h1 class="text-xl font-bold tracking-tight text-text-primary">EcoFinds</h1>
+</div>
+<nav class="hidden items-center gap-8 md:flex">
+<a class="text-sm font-medium text-text-secondary hover:text-primary" href="#">Home</a>
+<a class="text-sm font-medium text-text-secondary hover:text-primary" href="#">Shop</a>
+<a class="text-sm font-medium text-text-secondary hover:text-primary" href="#">Sell</a>
+<a class="text-sm font-medium text-text-secondary hover:text-primary" href="#">Community</a>
+</nav>
+<div class="flex items-center gap-2">
+<button class="flex h-10 w-10 items-center justify-center rounded-full text-text-secondary hover:bg-gray-100 hover:text-primary">
+<span class="material-symbols-outlined">
+                favorite_border
+              </span>
+</button>
+<button class="relative flex h-10 w-10 items-center justify-center rounded-full bg-primary text-white">
+<span class="material-symbols-outlined">
+                shopping_cart
+               </span>
+<div class="absolute -right-1 -top-1 flex h-5 w-5 items-center justify-center rounded-full bg-red-500 text-xs font-bold text-white">3</div>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow bg-[#F9FAFB] py-8 sm:py-12">
+<div class="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+<h2 class="text-3xl font-bold tracking-tight text-text-primary sm:text-4xl">Your Cart</h2>
+<div class="mt-8 space-y-6 rounded-lg bg-white p-4 shadow-sm sm:p-6">
+<div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+<div class="flex items-center gap-4">
+<div class="h-20 w-20 flex-shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEv53dwOB1Cx2xrKTlIL8du_ECd33x44-gb24CoFmUvKVz91YJbRbYOHyj-6kHZxy1UyX7I9ZdX_oR0-KP8jN-mRLypKlVow4EL3wtR2FxHwa2JAgcoGL9u0VBBg4I0hN8F0DOU7RVioBaETziG9hsDZpB-z9RLPeUpNBXHQ53Ed2hM0L-d1hsp334stzY5AZOtx4gQLpP5Zm2LJmTXw8UwPpLgAHqikqOp-tQwnl0K3RrivmXtAr_bsZnmwut3C7R2dGHoaEnslY");'></div>
+<div>
+<p class="text-base font-semibold text-text-primary">Vintage Denim Jacket</p>
+<p class="text-sm text-text-secondary">₹25.00</p>
+<button class="mt-1 text-xs font-medium text-red-500 hover:underline">Remove</button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">-</button>
+<span class="w-10 text-center text-sm font-medium">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">+</button>
+</div>
+</div>
+<hr class="border-border-color"/>
+<div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+<div class="flex items-center gap-4">
+<div class="h-20 w-20 flex-shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCiltSCCzJD8JQxRkpfUNgFJGbYSmqZqVQTSu7xtTnbKtZZpOdiGK1LoJw5dkZyNQ78bIwhbQO0tBZouxRmDkFYfgM8GURge4kDSI9KyizpbBqlHWyL_35m0N_pqybxJUpkbDs4od3eHvrxfoC6LJeneUrQh59ENsSz2tQNZJue7agVR-Af7X9gtnyGZpiXeFaPFpgqj4qdNRQ4SjChOwGXsEbT_zV2GoLdPQqtpwIhXbA2HYLemoS2XLKul7ZyjLnufSelGp1hpcE");'></div>
+<div>
+<p class="text-base font-semibold text-text-primary">Handmade Ceramic Mug</p>
+<p class="text-sm text-text-secondary">₹15.00</p>
+<button class="mt-1 text-xs font-medium text-red-500 hover:underline">Remove</button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">-</button>
+<span class="w-10 text-center text-sm font-medium">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">+</button>
+</div>
+</div>
+<hr class="border-border-color"/>
+<div class="flex flex-col items-center gap-4 sm:flex-row sm:justify-between">
+<div class="flex items-center gap-4">
+<div class="h-20 w-20 flex-shrink-0 rounded-md bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD5VnobVIQJos-vtopXIB19AZ5F4NHCeHxCbWRPIGkToJ74SR0I3Om9yV65vOSKOTCf23_dVYKEoVe2F8ea0YEMo54NXC6lkf8sTQQq3Xv1tw-jGkWshcYpBE0H5tHSzdmSI9K-2woXpV9qUxUOWZTWUqSAJLseuaia03tEChP9n21rRM1CDFvdHXaS0aAIjeQ1jzZ6t-79yY45lE2rcofxqiA7n1ums_tTWzGav5TVUyVTX7eRH1ofv6Q5rtdZMGEHKCSde1l8WQA");'></div>
+<div>
+<p class="text-base font-semibold text-text-primary">Upcycled Leather Tote Bag</p>
+<p class="text-sm text-text-secondary">₹30.00</p>
+<button class="mt-1 text-xs font-medium text-red-500 hover:underline">Remove</button>
+</div>
+</div>
+<div class="flex items-center gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">-</button>
+<span class="w-10 text-center text-sm font-medium">1</span>
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-border-color text-text-secondary hover:bg-gray-100">+</button>
+</div>
+</div>
+</div>
+<div class="mt-8 rounded-lg bg-white p-4 shadow-sm sm:p-6">
+<div class="space-y-2">
+<div class="flex justify-between text-sm text-text-secondary">
+<span>Subtotal</span>
+<span>₹70.00</span>
+</div>
+<div class="flex justify-between text-sm text-text-secondary">
+<span>Shipping</span>
+<span>₹5.00</span>
+</div>
+<div class="flex justify-between pt-2 text-base font-semibold text-text-primary">
+<span>Total</span>
+<span>₹75.00</span>
+</div>
+</div>
+<div class="mt-6">
+<button class="flex w-full items-center justify-center rounded-md bg-primary px-5 py-3 text-base font-medium text-white shadow-sm transition-colors hover:bg-primary-dark focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2">
+                  Proceed to Checkout
+                </button>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

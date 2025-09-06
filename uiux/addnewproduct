@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>EcoFinds - Add New Product</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #11d411;
+        --primary-color-light: #e7f3e7;
+        --text-color: #0d1b0d;
+        --placeholder-color: #4c9a4c;
+        --background-color: #f8fcf8;
+        --border-color: #cfe7cf;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .form-select {
+        background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%234c9a4c' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+        background-position: right 0.5rem center;
+        background-repeat: no-repeat;
+        background-size: 1.5em 1.5em;
+        padding-right: 2.5rem;
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+      }
+    </style>
+</head>
+<body class="bg-[var(--background-color)] text-[var(--text-color)]">
+<div class="flex min-h-screen flex-col">
+<header class="sticky top-0 z-10 flex items-center justify-between whitespace-nowrap border-b border-solid border-[var(--primary-color-light)] bg-[var(--background-color)]/80 px-6 py-4 backdrop-blur-sm sm:px-10">
+<div class="flex items-center gap-3">
+<svg class="h-8 w-8 text-[#2F855A]" fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path>
+</svg>
+<h1 class="text-xl font-bold tracking-tight">EcoFinds</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full transition-colors hover:bg-[var(--primary-color-light)]">
+<span class="material-symbols-outlined text-2xl text-[var(--text-color)]">notifications</span>
+</button>
+<div class="h-10 w-10 rounded-full bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCUwEXbXuq-1cgQdyFPnEZD78OLmdd3dGhWFXARuFfcLzDf6qMFiald7zG-uKr4Ohkvl-GmJD_oqMgFtTwwUWpPXLij5K3XY80LpFJmMe578AV-52pKzGrlMF5ZRUL3nuddjQBXaiuCZvg6TA7aTd7_swYfgbPS5d76jlSUVVcmVussfBfIAmMYuboV8mNlY08X_bOHK54bitl8aqPdSAm_dghN5a8bEAjej-3UM9RRSUnWUcDj1RyBxIrZZhfD-Fyge857HP1IzEs");'></div>
+</div>
+</header>
+<main class="container mx-auto max-w-2xl flex-1 px-4 py-8 sm:px-6 lg:px-8">
+<div class="flex items-center gap-4">
+<button class="flex h-10 w-10 items-center justify-center rounded-full transition-colors hover:bg-[var(--primary-color-light)]">
+<span class="material-symbols-outlined text-2xl">arrow_back</span>
+</button>
+<h2 class="text-3xl font-bold tracking-tight">Add New Product</h2>
+</div>
+<form class="mt-8 space-y-6">
+<div>
+<label class="block text-sm font-medium text-[var(--text-color)]" for="product-title">Product Title</label>
+<input class="mt-1 block w-full rounded-lg border-[var(--border-color)] bg-[var(--background-color)] px-4 py-3 text-base shadow-sm focus:border-green-500 focus:ring-green-500" id="product-title" placeholder="e.g., Vintage Leather Jacket" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-medium text-[var(--text-color)]" for="category">Category</label>
+<select class="form-select mt-1 block w-full rounded-lg border-[var(--border-color)] bg-[var(--background-color)] px-4 py-3 text-base shadow-sm focus:border-green-500 focus:ring-green-500" id="category">
+<option>Select Category</option>
+<option>Clothing</option>
+<option>Furniture</option>
+<option>Electronics</option>
+<option>Books</option>
+<option>Other</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-[var(--text-color)]" for="description">Description</label>
+<textarea class="mt-1 block w-full rounded-lg border-[var(--border-color)] bg-[var(--background-color)] px-4 py-3 text-base shadow-sm focus:border-green-500 focus:ring-green-500" id="description" placeholder="Describe your product in detail..." rows="4"></textarea>
+</div>
+<div>
+<label class="block text-sm font-medium text-[var(--text-color)]" for="price">Price</label>
+<div class="relative mt-1 rounded-md shadow-sm">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="text-[var(--placeholder-color)] sm:text-sm">₹</span>
+</div>
+<input class="block w-full rounded-lg border-[var(--border-color)] bg-[var(--background-color)] py-3 pl-7 pr-4 text-base focus:border-green-500 focus:ring-green-500" id="price" placeholder="0.00" type="number"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-[var(--text-color)]">Product Images</label>
+<div class="mt-2 flex cursor-pointer flex-col items-center justify-center rounded-lg border-2 border-dashed border-[var(--border-color)] px-6 py-10 transition-colors hover:border-green-500">
+<div class="text-center">
+<span class="material-symbols-outlined text-5xl text-[var(--placeholder-color)]">add_photo_alternate</span>
+<p class="mt-2 text-sm font-semibold text-green-600">
+<span class="relative">Upload a file</span>
+</p>
+<p class="mt-1 text-xs text-[var(--placeholder-color)]">or drag and drop</p>
+<p class="mt-1 text-xs text-[var(--placeholder-color)]">PNG, JPG, GIF up to 10MB</p>
+</div>
+</div>
+</div>
+<div>
+<button class="flex w-full justify-center rounded-lg bg-green-600 px-4 py-3 text-base font-semibold text-white shadow-sm transition-colors hover:bg-green-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-600" type="submit">
+              Submit Listing
+            </button>
+</div>
+</form>
+</main>
+</div>
+
+</body></html>

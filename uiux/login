@@ -1,0 +1,57 @@
+<html><head>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<title>EcoFinds - Login/Signup</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --brand-green: #34D399;
+        --brand-green-dark: #059669;
+        --brand-earth: #F3EAD3;
+        --brand-text: #374151;
+        --brand-text-light: #6B7280;
+        --brand-bg: #F9FAFB;
+      }
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+    </style>
+</head>
+<body class="bg-[var(--brand-bg)] text-[var(--brand-text)]">
+<div class="flex flex-col min-h-screen">
+<div class="flex flex-1 items-center justify-center p-4">
+<div class="w-full max-w-md space-y-8">
+<div class="text-center">
+<div class="flex justify-center mb-4">
+<div class="w-16 h-16 text-[var(--brand-green)]">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M44 11.2727C44 14.0109 39.8386 16.3957 33.69 17.6364C39.8386 18.877 44 21.2618 44 24C44 26.7382 39.8386 29.123 33.69 30.3636C39.8386 31.6043 44 33.9891 44 36.7273C44 40.7439 35.0457 44 24 44C12.9543 44 4 40.7439 4 36.7273C4 33.9891 8.16144 31.6043 14.31 30.3636C8.16144 29.123 4 26.7382 4 24C4 21.2618 8.16144 18.877 14.31 17.6364C8.16144 16.3957 4 14.0109 4 11.2727C4 7.25611 12.9543 4 24 4C35.0457 4 44 7.25611 44 11.2727Z" fill="currentColor"></path></svg>
+</div>
+</div>
+<h1 class="text-3xl font-bold tracking-tight text-gray-900">Sign in to EcoFinds</h1>
+<p class="mt-2 text-sm text-[var(--brand-text-light)]">Join our community of conscious consumers.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200 space-y-6">
+<div class="space-y-2">
+<label class="text-sm font-medium text-[var(--brand-text)]" for="email">Email address</label>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border-gray-300 bg-gray-50 focus:border-[var(--brand-green)] focus:ring-[var(--brand-green)] h-12 p-3 text-base" id="email" placeholder="you@example.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="text-sm font-medium text-[var(--brand-text)]" for="password">Password</label>
+<input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg border-gray-300 bg-gray-50 focus:border-[var(--brand-green)] focus:ring-[var(--brand-green)] h-12 p-3 text-base" id="password" placeholder="••••••••" type="password"/>
+</div>
+<div>
+<button class="flex w-full cursor-pointer items-center justify-center overflow-hidden rounded-lg h-12 px-4 bg-[var(--brand-green)] text-white text-base font-bold tracking-wide hover:bg-[var(--brand-green-dark)] transition-colors duration-300">
+                Login
+              </button>
+</div>
+</div>
+<p class="text-center text-sm text-[var(--brand-text-light)]">
+            Don't have an account? <a class="font-medium text-[var(--brand-green)] hover:text-[var(--brand-green-dark)]" href="#">Sign Up</a>
+</p>
+</div>
+</div>
+</div>
+
+</body></html>

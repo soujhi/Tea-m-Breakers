@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>EcoFinds - Previous Purchases</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-color: #4CAF50;--secondary-color: #F5F5F5;--text-primary: #333333;
+        --text-secondary: #666666;
+        --border-color: #E0E0E0;
+        --shadow-soft: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+      }
+      .eco-icon {
+        color: var(--primary-color);
+      }
+    </style>
+</head>
+<body class="relative flex size-full min-h-screen flex-col bg-[var(--secondary-color)] group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-[var(--border-color)] bg-white px-6 md:px-10 py-4 shadow-sm">
+<div class="flex items-center gap-3 text-[var(--text-primary)]">
+<span class="material-symbols-outlined text-3xl text-green-600">
+            eco
+          </span>
+<h1 class="text-2xl font-bold leading-tight tracking-tight">
+            EcoFinds
+          </h1>
+</div>
+<div class="flex flex-1 justify-end gap-3 md:gap-4">
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined text-gray-600">
+              favorite_border
+            </span>
+</button>
+<button class="flex items-center justify-center rounded-full h-10 w-10 hover:bg-gray-100 transition-colors">
+<span class="material-symbols-outlined text-gray-600">
+              shopping_bag
+            </span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10 border-2 border-gray-200" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC1-pb_6UBuB75ouraoeaoMyXBdn8T_BKCGDXvAFBh5I287JInRhaQzjC6sNFOBBzTWgLDQTXaC1dSEQRskeNCTQ2a1B2keI7qyGidNrakXP98eiSmVWIGhwiEASw0W5uGxKhBqpILEIRIeeEXJbF6y94eXgMOPo_Stc2-SM238m-JCP0BukbdkmMu2z7yZHZ7XqcB4fHiyl6CerrpAx-VOioVi3OXuR8juNhe8ixuTgo32Cobv8PcnLHAtgZBHQdv0rDV4ILipBx8");'></div>
+</div>
+</header>
+<main class="flex-1 px-4 sm:px-6 md:px-10 lg:px-20 xl:px-40 py-8">
+<div class="layout-content-container mx-auto flex max-w-4xl flex-col gap-8">
+<h2 class="text-[var(--text-primary)] text-3xl font-bold tracking-tight">
+            Previous Purchases
+          </h2>
+<div class="flex flex-col gap-4">
+<div class="flex items-center gap-4 bg-white p-4 rounded-lg shadow-[var(--shadow-soft)] transition-shadow hover:shadow-md">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAAHNZVIA6kf80l-CS7rWS2pmlnufhCN2ZrLYZodTEB1iYml-er9h8ScbPt1yQ_-9bouPsMZ__2cCUyibKfaqW7ZlWii0pz1gZIIqwAfC8bqKv7agpfmsGJD17dUmm-PUFm3zsVPjPfx887BFR-3m6X6cACaB4FgCaD9BaZQ2UMvUnTEDHdGieMpiRG0N2XbG-pHqBL4qMCNhwiYVqS6QCblLwp9YY7_on-IFdbb9jqAGkzI0953w7T-2WuYZ4z5T_yRtGR2dxxnMs");'></div>
+<div class="flex flex-col sm:flex-row flex-1 justify-between items-start sm:items-center gap-2">
+<div class="flex flex-col">
+<p class="text-[var(--text-primary)] text-lg font-semibold leading-normal">
+                    Vintage Leather Jacket
+                  </p>
+<p class="text-[var(--text-secondary)] text-sm font-normal leading-normal">
+                    Purchased on July 15, 2023
+                  </p>
+</div>
+<p class="text-[var(--text-primary)] text-lg font-medium leading-normal shrink-0">
+                  ₹85.00
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-lg shadow-[var(--shadow-soft)] transition-shadow hover:shadow-md">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBVquSretjMGolPZ1ObPf9JidOFPgnTocdesIJySbJVmj69wRrhFeTKJ5Xn_vAINVuYXyQl8J-AZrk40aDQrq9Orsbom7zmzHSJqVojwgfHPMcuZIOy9Ogot8w_idLVwtOobgAHWSWMv8vdJvXCAQPuoLGBNVMrrDRywTo-omsIMJDA52yMFIUYySS9Xar7_Rddn04rxEVgwDBB3bmsF1dI6_YAXyUoinN9wS5gaPTtecrPpqq0LG7j9ilaJdn3vSlP98DeKcdqlqM");'></div>
+<div class="flex flex-col sm:flex-row flex-1 justify-between items-start sm:items-center gap-2">
+<div class="flex flex-col">
+<p class="text-[var(--text-primary)] text-lg font-semibold leading-normal">
+                    Handmade Ceramic Vase
+                  </p>
+<p class="text-[var(--text-secondary)] text-sm font-normal leading-normal">
+                    Purchased on June 22, 2023
+                  </p>
+</div>
+<p class="text-[var(--text-primary)] text-lg font-medium leading-normal shrink-0">
+                  ₹30.00
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-lg shadow-[var(--shadow-soft)] transition-shadow hover:shadow-md">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuD-gkTXBIaN0wcwSoJZiw75--TQOGn-9DGwlqTfaD9FftvOzxCbXYicq4q27hbQq6V4ViwQO_9Ubrcf_mUqm1RQqhNKpx4WBLLCxjK_I9rK5eaEQGlJMbZXHDJlneiV95dRLB6i09U5OSkuoltLIIvKfGfFSSLrhCLGQ3iWU8IImwqwHmNJjUVwZaY9Tjfimndo1zTrnUSVH-XiU9rlTn3zRQ3BxDZe5lB57Gy7MeuEsPNzsiWr1Y1l0UJ_09HGh7CH3t2P2tlbEa4");'></div>
+<div class="flex flex-col sm:flex-row flex-1 justify-between items-start sm:items-center gap-2">
+<div class="flex flex-col">
+<p class="text-[var(--text-primary)] text-lg font-semibold leading-normal">
+                    Upcycled Denim Tote Bag
+                  </p>
+<p class="text-[var(--text-secondary)] text-sm font-normal leading-normal">
+                    Purchased on May 10, 2023
+                  </p>
+</div>
+<p class="text-[var(--text-primary)] text-lg font-medium leading-normal shrink-0">
+                  ₹25.00
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-lg shadow-[var(--shadow-soft)] transition-shadow hover:shadow-md">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCStesQD2aseNhVCDyKpj-Q4sIYjxB1GWyhJkQ7zrfG1jTHHVHnbWKsanOn_bnzNrvLWjVf8KkSo8ILY-yzel0ZqCFa4KHxP-ascV062TvObJZJiPevj2vtFV4_jGLVeKQNPYkwGeikLi2Ks3nciKCXH4GEpaWEl4RmuISWwGkVCVw2KtiB7J3tibyriL7WzWeP9MW5I1RpcdHc9zupPFgjFebjjH7niuHItiOu0muju1LGnpBqtJJtLL3l0A0RvZIPC5gze9pJsRM");'></div>
+<div class="flex flex-col sm:flex-row flex-1 justify-between items-start sm:items-center gap-2">
+<div class="flex flex-col">
+<p class="text-[var(--text-primary)] text-lg font-semibold leading-normal">
+                    Secondhand Books Bundle
+                  </p>
+<p class="text-[var(--text-secondary)] text-sm font-normal leading-normal">
+                    Purchased on April 1, 2023
+                  </p>
+</div>
+<p class="text-[var(--text-primary)] text-lg font-medium leading-normal shrink-0">
+                  ₹40.00
+                </p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white p-4 rounded-lg shadow-[var(--shadow-soft)] transition-shadow hover:shadow-md">
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-md size-20 shrink-0" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuClMfpYLOgO3uB0l__H6cQouR-EpC-aoewXdD4zHRC9EcAe1ATJuUPF5m68qPH_kjAMQJgsRyorX39x_1d-ZK4gbCh6khPbaAyajZR8zyywM9cBUnkbFKZ6JetDOFKpyifiuSzhjjZN7-eU3zY6GcylaFS02Z4AgBfeYHASlkQZUQKnys6Lr5wYwrITi41b0upVhxVYhekwisB7xhELfY9jLI4ezHBUuhKM4sa-oe8PtFaxPMF3AYUjP4S7EkpXEVcDswB3P_1CPZM");'></div>
+<div class="flex flex-col sm:flex-row flex-1 justify-between items-start sm:items-center gap-2">
+<div class="flex flex-col">
+<p class="text-[var(--text-primary)] text-lg font-semibold leading-normal">
+                    Refurbished Desk Lamp
+                  </p>
+<p class="text-[var(--text-secondary)] text-sm font-normal leading-normal">
+                    Purchased on March 18, 2023
+                  </p>
+</div>
+<p class="text-[var(--text-primary)] text-lg font-medium leading-normal shrink-0">
+                  ₹50.00
+                </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>

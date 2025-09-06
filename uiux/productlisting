@@ -1,0 +1,138 @@
+<html><head>
+<meta charset="utf-8"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link as="style" href="https://fonts.googleapis.com/css2?display=swap&amp;family=Inter%3Awght%40400%3B500%3B700%3B900&amp;family=Noto+Sans%3Awght%40400%3B500%3B700%3B900" onload="this.rel='stylesheet'" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<title>Stitch Design</title>
+<link href="data:image/x-icon;base64," rel="icon" type="image/x-icon"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<style type="text/tailwindcss">
+      :root {
+        --primary-500: #38A169;
+        --primary-600: #2F855A;
+        --neutral-100: #F7FAFC;
+        --neutral-200: #EDF2F7;
+        --neutral-700: #4A5568;
+        --neutral-800: #2D3748;
+        --neutral-900: #1A202C;
+      }
+      .logo-leaf {
+        color: var(--primary-500);
+      }
+    </style>
+</head>
+<body class="bg-neutral-100 font-sans">
+<div class="relative flex size-full min-h-screen flex-col group/design-root overflow-x-hidden" style='font-family: Inter, "Noto Sans", sans-serif;'>
+<div class="layout-container flex h-full grow flex-col">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-neutral-200 px-10 py-4 shadow-sm bg-white">
+<div class="flex items-center gap-2 text-neutral-800">
+<span class="material-symbols-outlined logo-leaf text-3xl">eco</span>
+<h1 class="text-2xl font-bold tracking-tight">EcoFinds</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden md:flex items-center gap-4">
+<a class="text-neutral-700 hover:text-primary-500 transition-colors" href="#">Home</a>
+<a class="text-neutral-700 hover:text-primary-500 transition-colors" href="#">Categories</a>
+<a class="text-neutral-700 hover:text-primary-500 transition-colors" href="#">About</a>
+</div>
+<button class="text-neutral-700 hover:text-primary-500 transition-colors">
+<span class="material-symbols-outlined">favorite_border</span>
+</button>
+<div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-10" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBI-TaZLfetE9jQDjnzQ2TonS9yNxzcAOyEBU15LZo3eVVjLSlzDeOLwlQR9UxX2Al7zyhdrrC4I8fEOQ5STLQhQHQcMSdMSyosQW5zUBktwsIhSBA71LhXY-zRDfey74xENt0Pv4e-HKj9lLdrryC8H45aQtwoEHnrzpovHEEiqqujJfxsHMbQzfJTmZL2sjWrbCyVZx-aSTLkQBqIHNiRtGggIbUttdO6PMaJeSLZUoBTnJFZPlAKjR68oZmXkxrn0k7qrOauTaI");'></div>
+</div>
+</header>
+<main class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-8">
+<div class="layout-content-container flex flex-col w-full max-w-7xl">
+<div class="flex flex-col md:flex-row gap-6 items-center mb-8">
+<div class="relative flex-grow w-full">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-neutral-700">search</span>
+<input class="form-input w-full rounded-full border-neutral-200 bg-white py-3 pl-12 pr-4 text-neutral-900 placeholder:text-neutral-700 focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-shadow" placeholder="Search for anything..." type="text"/>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 -mx-4 px-4 md:overflow-visible md:pb-0 md:-mx-0 md:px-0">
+<button class="flex-shrink-0 cursor-pointer rounded-full bg-primary-500 px-4 py-2 text-sm font-semibold text-white shadow-sm hover:bg-primary-600 transition-colors">All</button>
+<button class="flex-shrink-0 cursor-pointer rounded-full bg-white px-4 py-2 text-sm font-medium text-neutral-800 border border-neutral-200 hover:bg-neutral-200 transition-colors">Clothing</button>
+<button class="flex-shrink-0 cursor-pointer rounded-full bg-white px-4 py-2 text-sm font-medium text-neutral-800 border border-neutral-200 hover:bg-neutral-200 transition-colors">Furniture</button>
+<button class="flex-shrink-0 cursor-pointer rounded-full bg-white px-4 py-2 text-sm font-medium text-neutral-800 border border-neutral-200 hover:bg-neutral-200 transition-colors">Electronics</button>
+<button class="flex-shrink-0 cursor-pointer rounded-full bg-white px-4 py-2 text-sm font-medium text-neutral-800 border border-neutral-200 hover:bg-neutral-200 transition-colors">Books</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-6">
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCSVVFW_gT-r5Ip1mFFW-rorAW0aqVh3mu4s_jpF1GMh5UiVjul4V8QGx_14N7Xwei_dtWjBeMKx_XNFRZcTLPvlr3GqpRAKHe63AFKhdKqQqkbXDpxp9hfRgSUvm1yQLZw7XiE5kh3pD4tVbzCV_4bPWt5RvPssAZ28sIog4Ptm0k7Kxb5n8PzWhj5hTSulYmosrTLvrjQYhJbKMhZ86hvtvLBd7pD0BeiOvf0Zvsw74tmqHsd8u5D56fieZxSPJ6QL8_GsCBt5Mc");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Vintage Leather Jacket</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹85</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBQkpu6mLp38ApGZlkp7EhwIpMkhPZ6c9QB7v14AcO9ECbO5mCYBEx-xut6a8RosFNR2DdvmO348TBShZWepblgVVOJL80nRTTLtt6dJ5_XHMP-OmJyCMYGF24dsFmxrWwYrN1j0cQHA9Re4LuBJ1JJ-M1m-BqMd2J_JydrnyEgv8LcWUI0gcfJiqkXlETd7WdjIj4nvyWG_G5jpTbBHqQUrcQNdXyhYHGQMW4tVuBrqE1LwKmWsVJLmLagEfieMft_rWNAKcifRQE");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Mid-Century Modern Chair</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹150</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA2yOI_s8gmXwSah5cKD313Z0yq58BqI25NdQ0YPupzWhuaGdk1UjjiWhnHyE9lqFvxw-xpePdzkSdiC8qWKNJaZGyt7ykf48WGqcS7r2DrrhQgOdzqoB7NDJSmS8xmXqFKwmIZ5kH4Oc5W4fiQJI33BC_CMybIRTVPJxsxGhCsL61-GS2AExf6-i82Jmuh1s0l2Ox8g6D3_GuZYWQ_oow5xvqjIZ-uxWE_bireP1DUerMTnSIprjWVHcKlwUUmZR5wDonx1TYjpBk");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Refurbished Laptop</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹450</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDcSn7dmOJiWg4bmcDuEbN0fUSi0a37vPAp7Dmm2pQMrsBcp3zoi9S8tN7eQjPzvZ3jJMjqwQRHUU0ETtJXtv-BdOB9Q_Q1bQ7uk0M9KvLtL4PoVihWtnDVwWNPwaqzv6aNVKFBSLC8e16kkwotKa213PWySS3LTZJX0kGSGFXR3jexVPPh0f8ibhwL6gGRsV_Q-u206UAR7K9CqxK14P6gSr-eRtR_Gp2Dd6RvgeGIf4pM8PjebVvD08986iRA7s8eHz68QqEwh0U");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Classic Novels Collection</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹60</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBIi1C0GNZfpLccxZoUwXq1W06mYpK7w3JZG1iHwoRsKkJXlyjqxiaFF4UmU3VAjPZhhM5_VYlKLtbUxi2ZNRXW3Elra1szlfABH2aOduXXjhmghW9sWan9lAro5e8wm2QUW4U4dcYxKOSO8zxxpJXvr4BQ63Cvea1tM7MuED4TiMfegrXfQEVDdBcrrqzN-Xj_Y-krhRZuEqNZapFpe8jpU34W0aVnEkd0MZnjDpzmFOX0FsvDb0nA4i4mVvpntqyE3bMJlPj5-1c");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Handmade Ceramic Vase</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹35</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC3QEVdcZIi-2MXQS71k1Ch5MI-lAtVOHJfdfzsIyjgpPolCo_XnbSaVIq2JaoLgQNyD8OQ5YJZNn5YlYff-hqNrwxPEKU0yruqgQmBN5P-_G29qNyQxWH9IGkIl82EKtS--c0ioixauKp-O1VP6YhiLWkBarr9ZqAe0_Or_PMNPd4H9uTQPLa5e5Gdx0pBXuf2ZubNNqPBNCM9s3CRHJYpi-Gg7ACb4I-3B6_o5f3ChuLiL92Z6LcXBozMKezL1FBKbmdzGV-mOcg");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Designer Handbag</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹220</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBZ2z9WqH_1jzl70yGEflmx1cHQ6OUqJOjs94Xk4hczUEqFLNiLfOPBV-TZdTb6rH5QyqWb5blSKsZ0F_PuJnZrqZ_GtJNY4u2zTJsPIFcZZGAns5EO8BG5bX3p1di2d55DrFgjCsYGag8NcR0QMN8xzptO6i6gavHgPM1sS2R_IPmDCJUx5hI2AICQZ04u-EWmc9JeUKI2dQjUec5XPp8_ms0aWcAdrm_nxq4wx6i32XMl-I5fkKpAC0Pi0OTDH0uHd7AZuBEGG-I");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Upcycled Denim Jeans</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹55</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDddg5EamYme85axEmGXnzzK29yNmuPCoCPqMCaP7pfXnDuNe6P3Cc-fDsriAj3EsJx15Sx2veYb4HmsfcCXTolNyxoyymV5K8qj2fdQ9caUCdgD9TXALVWUioMmccj2hF3g_dxduUy-ZUL1IQVnUl3gwmMYu-zQcf2LFps6MviCLTRyJCOy7lOllXrzXWs3i1iXFVqWq-cSC8AKcEDQAIO-bZiXZDX1SOH27vmH7SZM3LSFvuKkwJS83IxE9yuT9BVfqDrO0Qm7no");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Antique Wooden Desk</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹300</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDMk63oqcyykl5p6GD-07MgsOq9IwzKiLR0LP-ffH5vlEwUzUfiQTLDA50oyrmCDMtTb7UkxdR7HbwB8p3IJbF_CgzcoM0egvfQi64aQR_LwYlYlo948EWnG77FwSF6McKHLlkEeO-_Mf-V3EYlMo5BKoa8w1sFAI7cxwAS8NNPMY8-mzrAOnXiAKb5Hb96nXgj8IqSYwGt0Nkt5ZuuW4D6qRMo0rnrP0UpExCe-Hy8gARYa3siNuNeSMDQlHNokaz3ztpyqxUSc58");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Wireless Headphones</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹120</p>
+</div>
+</div>
+<div class="flex flex-col gap-3 rounded-xl overflow-hidden bg-white shadow-md hover:shadow-lg transition-shadow cursor-pointer group">
+<div class="w-full bg-center bg-no-repeat aspect-square bg-cover group-hover:scale-105 transition-transform duration-300" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDd0Mpd09YAWIwqvvJumAgWPt5vnfgJvplMLmZUVUD0kja6KCpV8_x9KowOtIBBtuUsxuwbIbPky_P8IcUGFvwuYHLEVAo8AEZEHUbgJ5eh7zxPgVI2L29wsgoeIl6jDgsAWlGEQD85Lu_0_58D8SXp0JCHLwWKheRkZ-cgbbjqrAFxp5bWuG5PzNdDF82uIoZCmNNorqAXTH856IoKuY0nW-DJ7cTbPrfqIQQKgVq1ejZDuxaxVU6EIWi74F1NmrvvR8_vbRdchMM");'></div>
+<div class="p-4">
+<h3 class="text-neutral-900 text-lg font-semibold leading-tight truncate">Rare First Edition Book</h3>
+<p class="text-primary-500 text-base font-bold leading-normal mt-1">₹100</p>
+</div>
+</div>
+</div>
+</div>
+</main>
+<button class="fixed bottom-8 right-8 flex items-center justify-center size-16 rounded-full bg-primary-500 text-white shadow-lg hover:bg-primary-600 transition-all duration-300 transform hover:scale-110">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+</div>
+</div>
+</body></html>
